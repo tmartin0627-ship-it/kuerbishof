@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Number Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: a single column of three big game cards on a soft sky; built for a parent handing a tablet to a child. */
+:root{--sky:#e9f4ff;--sky-hi:#fff8ec;--ink:#2b2540;--muted:#5d5670;--card:#ffffff;--edge:#d8d2e6;--accent:#ff7a45;--display:'Fredoka','Trebuchet MS',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--sky-hi),var(--sky));color:var(--ink);font-family:var(--display);padding-block:28px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{margin:0;font-size:clamp(34px,8vw,52px);line-height:1;color:var(--accent);text-wrap:balance}
+p{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--muted);line-height:1.5;max-width:60ch}
+a.game{display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:24px;padding:16px 18px;box-shadow:0 7px 0 var(--edge),0 12px 26px rgba(40,30,80,.08)}
+a.game:active{transform:translateY(4px);box-shadow:0 3px 0 var(--edge)}
+a.game:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+.icon{width:72px;height:72px;flex:none;border-radius:20px;display:grid;place-items:center}
+.icon svg{width:62px;height:62px}
+.txt{min-width:0}
+.txt b{display:block;font-size:24px;line-height:1.15}
+.txt span{display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;color:var(--muted);margin-top:2px}
+.tag{margin-left:auto;flex:none;font-size:13px;font-weight:600;background:#ffe6d9;color:#a33f12;border-radius:999px;padding:4px 10px}
+.tips{background:rgba(255,255,255,.7);border-radius:18px;padding:14px 18px}
+.tips p+p{margin-top:6px}
+@media (max-width:420px){ .tag{display:none} }
+</style>
+</head>
+<body>
+<main>
+  <h1>Number Games</h1>
+  <p>Talking maths games for children around 4. Turn the sound up: every instruction is read aloud.</p>
+
+  <a class="game" href="number-worlds.html">
+    <div class="icon" style="background:linear-gradient(160deg,#3a3f9e,#141a52)"><svg viewBox="0 0 100 100"><path d="M50 6Q72 26 70 64H30Q28 26 50 6Z" fill="#f4f6fb" stroke="#b8c0d8" stroke-width="3"/><circle cx="50" cy="36" r="9" fill="#6cc4ff"/><path d="M30 48L14 72L30 68ZM70 48L86 72L70 68Z" fill="#ff5a6a"/><path d="M38 64L50 94L62 64Z" fill="#ffc93c"/></svg></div>
+    <div class="txt"><b>Number Worlds</b><span>Princess, dinosaur or space. Numbers to 20, questions that adapt, and a progress page for grown-ups.</span></div>
+    <span class="tag">Newest</span>
+  </a>
+
+  <a class="game" href="marigolds-castle.html">
+    <div class="icon" style="background:linear-gradient(160deg,#ffd1e6,#d9c2ff)"><svg viewBox="0 0 100 100"><path d="M14 74L18 30L36 52L50 22L64 52L82 30L86 74Z" fill="#ffc93c" stroke="#d99a0f" stroke-width="4" stroke-linejoin="round"/><rect x="14" y="72" width="72" height="12" rx="4" fill="#f2b21f"/><circle cx="50" cy="56" r="7" fill="#ff5c8a"/></svg></div>
+    <div class="txt"><b>Marigold's Castle</b><span>The princess game: counting, number bonds to 10, races and dress-up.</span></div>
+  </a>
+
+  <a class="game" href="number-patch.html">
+    <div class="icon" style="background:linear-gradient(160deg,#dff3ff,#bfe6a6)"><svg viewBox="0 0 100 100"><path d="M50 28Q51 15 59 9" stroke="#4d7a2a" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="31" cy="60" rx="21" ry="28" fill="#e46f12"/><ellipse cx="69" cy="60" rx="21" ry="28" fill="#e46f12"/><ellipse cx="50" cy="60" rx="23" ry="31" fill="#f7901f"/></svg></div>
+    <div class="txt"><b>Pip's Number Patch</b><span>The first pumpkin game: counting to 10 and simple number bonds.</span></div>
+  </a>
+
+  <div class="tips">
+    <p>Progress is saved in this browser on this device.</p>
+    <p>In Number Worlds, press and hold "Grown-ups" on the home screen to see progress.</p>
+  </div>
+</main>
+</body>
+</html>
